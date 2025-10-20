@@ -1,0 +1,14 @@
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\bin\Debug\net8.0\DODATKOVE1.exe
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\bin\Debug\net8.0\DODATKOVE1.deps.json
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\bin\Debug\net8.0\DODATKOVE1.runtimeconfig.json
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\bin\Debug\net8.0\DODATKOVE1.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\bin\Debug\net8.0\DODATKOVE1.pdb
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.GeneratedMSBuildEditorConfig.editorconfig
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.AssemblyInfoInputs.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.AssemblyInfo.cs
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.csproj.CoreCompileInputs.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\refint\DODATKOVE1.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.pdb
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\DODATKOVE1.genruntimeconfig.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE1\obj\Debug\net8.0\ref\DODATKOVE1.dll

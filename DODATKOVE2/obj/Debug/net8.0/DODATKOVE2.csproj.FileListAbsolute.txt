@@ -1,0 +1,14 @@
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\bin\Debug\net8.0\DODATKOVE2.exe
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\bin\Debug\net8.0\DODATKOVE2.deps.json
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\bin\Debug\net8.0\DODATKOVE2.runtimeconfig.json
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\bin\Debug\net8.0\DODATKOVE2.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\bin\Debug\net8.0\DODATKOVE2.pdb
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.GeneratedMSBuildEditorConfig.editorconfig
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.AssemblyInfoInputs.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.AssemblyInfo.cs
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.csproj.CoreCompileInputs.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\refint\DODATKOVE2.dll
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.pdb
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\DODATKOVE2.genruntimeconfig.cache
+C:\laboratorni5semestr\KPP\lab4\DODATKOVE2\obj\Debug\net8.0\ref\DODATKOVE2.dll
